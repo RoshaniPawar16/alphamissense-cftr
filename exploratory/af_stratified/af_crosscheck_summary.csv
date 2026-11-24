@@ -1,0 +1,2 @@
+n_variants,n_crosscheck_agrees,n_crosscheck_disagrees,disagreeing_variants,gene_query_n_records,gene_id,gene_chrom,gene_start,gene_stop
+257,257,0,,7577,ENSG00000001626,7,117287120,117715971

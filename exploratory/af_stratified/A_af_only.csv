@@ -1,0 +1,2 @@
+analysis,score,n,n_pos,n_neg,auc,ci_low,ci_high,point_estimate_not_interpretable,ci_low_not_interpretable,ci_high_not_interpretable,interpretable,interpretation,ci_method,n_category_c_excluded,source
+A,-log10(AF + 1e-6); (a) and (b) set to AF = 0,257,224,33,0.984037,0.969278,0.994453,,,,True,interpretable,"percentile bootstrap, 2000 resamples, default_rng(42), stratified by label",0,af_by_variant.csv

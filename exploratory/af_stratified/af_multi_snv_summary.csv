@@ -1,0 +1,2 @@
+n_protein_changes_with_gt1_snv,n_cf_causing,n_non_cf_causing,n_with_2_snvs,n_with_3_snvs,n_candidates_differ_in_missingness_class,n_candidates_differ_in_AF_lt_1e-4_membership,n_non_cf_causing_candidates_differ_in_AF_lt_1e-4_membership,rule
+29,25,4,25,4,21,3,2,SNV in results/phase1/inputs_cadd_raw.json coord (the SNV the paper scored with CADD)

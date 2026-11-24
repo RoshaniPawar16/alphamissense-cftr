@@ -1,0 +1,7 @@
+model,term,coef,se,z,p_wald,loglik,converged,n,n_pos,n_neg,lrt_chi2,lrt_df,lrt_p,estimator,fit_warnings,n_category_c_excluded
+M0: label ~ logAF,const,-13.39826522217754,2.4588611553896476,-5.44897185138311,5.066182981644455e-08,-27.392089854044745,True,257,224,33,,,,"statsmodels Logit, unpenalised MLE; logAF = log10(AF + 1e-6)",,0
+M0: label ~ logAF,logAF,-3.3508038960333755,0.5747764673470777,-5.829751366647374,5.551002122464677e-09,-27.392089854044745,True,257,224,33,,,,"statsmodels Logit, unpenalised MLE; logAF = log10(AF + 1e-6)",,0
+M1: label ~ logAF + AM_score,const,-18.719846762040248,4.733284582135292,-3.95493793732455,7.655452192530061e-05,-14.63422325058432,True,257,224,33,,,,"statsmodels Logit, unpenalised MLE; logAF = log10(AF + 1e-6)",,0
+M1: label ~ logAF + AM_score,logAF,-3.3848329913441075,0.8766504399832923,-3.8610976929511582,0.00011287875554469407,-14.63422325058432,True,257,224,33,,,,"statsmodels Logit, unpenalised MLE; logAF = log10(AF + 1e-6)",,0
+M1: label ~ logAF + AM_score,am_pathogenicity,8.199939826456703,2.351214862824272,3.4875331710888218,0.0004874984467431114,-14.63422325058432,True,257,224,33,,,,"statsmodels Logit, unpenalised MLE; logAF = log10(AF + 1e-6)",,0
+LRT M1 vs M0,am_pathogenicity,,,,,,,257,224,33,25.51573320692085,1,4.3879015434486105e-07,"statsmodels Logit, unpenalised MLE; logAF = log10(AF + 1e-6)",,0

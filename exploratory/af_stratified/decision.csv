@@ -1,0 +1,14 @@
+row_type,name,value,result,source_csv,note
+condition,B_n_neg_lt_10,7,TRUE,B_rare_1e-4.csv,
+condition,D_LRT_p_ge_0.05,4.3879015434486105e-07,FALSE,D_models.csv,
+condition,B_AM_CI_includes_0.5,0.827756-0.988911,FALSE,B_rare_1e-4.csv,computed on a stratum labelled not interpretable; shown for the rule table only
+condition,B_AM_CI_includes_0.955,0.827756-0.988911,TRUE,B_rare_1e-4.csv,computed on a stratum labelled not interpretable; shown for the rule table only
+condition,B_AM_CI_lower_ge_0.85,0.827756,FALSE,B_rare_1e-4.csv,computed on a stratum labelled not interpretable; shown for the rule table only
+condition,D_LRT_p_lt_0.05,4.3879015434486105e-07,TRUE,D_models.csv,
+condition,A_AUC_ge_0.75,0.984037,TRUE,A_af_only.csv,
+condition,B_AUC_drop_gt_0.05_vs_0.955,0.029363999999999946,FALSE,B_rare_1e-4.csv,computed on a stratum labelled not interpretable; shown for the rule table only
+rule,1 UNDERPOWERED,B_n_neg_lt_10,TRUE,decision.csv,evaluated in order; first TRUE wins
+rule,2 SHORTCUT,D_LRT_p_ge_0.05 OR B_AM_CI_includes_0.5,FALSE,decision.csv,evaluated in order; first TRUE wins
+rule,3 HOLDS,(B_AM_CI_includes_0.955 OR B_AM_CI_lower_ge_0.85) AND D_LRT_p_lt_0.05,TRUE,decision.csv,evaluated in order; first TRUE wins
+rule,4 PARTIAL SHORTCUT,A_AUC_ge_0.75 AND B_AUC_drop_gt_0.05_vs_0.955 AND D_LRT_p_lt_0.05,FALSE,decision.csv,evaluated in order; first TRUE wins
+decision,1 UNDERPOWERED,first matching rule,APPLIES,decision.csv,

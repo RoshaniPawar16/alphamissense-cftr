@@ -1,0 +1,6 @@
+missingness_class,description,n,n_cf_causing,n_non_cf_causing
+a_no_record,(a) no gnomAD record,82,82,0
+b_af_zero,"(b) record present, joint AC = 0 (AF = 0)",11,11,0
+c_af_missing,"(c) record present, joint AF missing/NA (joint null or AN = 0)",0,0,0
+observed,"record present, joint AF > 0",164,131,33
+TOTAL,all benchmark variants,257,224,33

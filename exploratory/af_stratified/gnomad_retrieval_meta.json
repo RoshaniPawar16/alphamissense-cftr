@@ -1,0 +1,13 @@
+{
+ "endpoint": "https://gnomad.broadinstitute.org/api",
+ "dataset": "gnomad_r4",
+ "reference_genome": "GRCh38",
+ "gene_query": "{gene(gene_symbol:\"CFTR\",reference_genome:GRCh38){gene_id symbol chrom start stop variants(dataset:gnomad_r4){variant_id joint{ac an homozygote_count filters} exome{ac an af filters} genome{ac an af filters}}}}",
+ "gene_query_http_status": 200,
+ "gene_query_started_utc": "2026-11-24T13:06:52.738147+00:00",
+ "gene_query_finished_utc": "2026-11-24T13:06:53.092514+00:00",
+ "per_variant_query_fields": "{variant_id reference_genome joint{ac an homozygote_count filters} exome{ac an af} genome{ac an af}}",
+ "per_variant_finished_utc": "2026-11-24T13:08:13.960980+00:00",
+ "retrieval_date_utc": "2026-11-24",
+ "version_note": "The API exposes no version field. The gnomAD browser source (github.com/broadinstitute/gnomad-browser, dataset-metadata/metadata.ts line 21, main branch, last commit 266f1ee dated 2026-09-28, read 2026-11-24) labels dataset gnomad_r4 as 'gnomAD v4.1.2'."
+}

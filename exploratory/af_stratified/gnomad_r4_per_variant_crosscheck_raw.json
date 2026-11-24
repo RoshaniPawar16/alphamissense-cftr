@@ -1,0 +1,4055 @@
+{
+ "7-117480132-C-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117480138-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117504278-G-A": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.856246451892461e-07,
+    "an": 1458524
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1610782,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117504278-G-A"
+  },
+  "error": null
+ },
+ "7-117504279-G-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117504288-A-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117504290-C-T": {
+  "data": {
+   "exome": {
+    "ac": 2241,
+    "af": 0.0015352869362907303,
+    "an": 1459662
+   },
+   "genome": {
+    "ac": 190,
+    "af": 0.001248177004637963,
+    "an": 152222
+   },
+   "joint": {
+    "ac": 2431,
+    "an": 1611884,
+    "filters": [],
+    "homozygote_count": 9
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117504290-C-T"
+  },
+  "error": null
+ },
+ "7-117504336-C-A": {
+  "data": {
+   "exome": {
+    "ac": 0,
+    "af": 0,
+    "an": 1448374
+   },
+   "genome": null,
+   "joint": {
+    "ac": 0,
+    "an": 1600604,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117504336-C-A"
+  },
+  "error": null
+ },
+ "7-117504347-T-C": {
+  "data": {
+   "exome": {
+    "ac": 0,
+    "af": 0,
+    "an": 1430364
+   },
+   "genome": null,
+   "joint": {
+    "ac": 0,
+    "an": 1582680,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117504347-T-C"
+  },
+  "error": null
+ },
+ "7-117509035-G-A": {
+  "data": {
+   "exome": {
+    "ac": 17,
+    "af": 1.1786566087969383e-05,
+    "an": 1442320
+   },
+   "genome": null,
+   "joint": {
+    "ac": 17,
+    "an": 1594642,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117509035-G-A"
+  },
+  "error": null
+ },
+ "7-117509038-T-C": {
+  "data": {
+   "exome": {
+    "ac": 5,
+    "af": 3.45655729658506e-06,
+    "an": 1446526
+   },
+   "genome": null,
+   "joint": {
+    "ac": 5,
+    "an": 1598888,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117509038-T-C"
+  },
+  "error": null
+ },
+ "7-117509038-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117509047-G-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117509069-C-T": {
+  "data": {
+   "exome": {
+    "ac": 171,
+    "af": 0.00011706523614317284,
+    "an": 1460724
+   },
+   "genome": {
+    "ac": 5,
+    "af": 3.2851079486471923e-05,
+    "an": 152202
+   },
+   "joint": {
+    "ac": 176,
+    "an": 1612926,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117509069-C-T"
+  },
+  "error": null
+ },
+ "7-117509084-C-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117509090-G-A": {
+  "data": {
+   "exome": {
+    "ac": 825,
+    "af": 0.0005648046597411346,
+    "an": 1460682
+   },
+   "genome": {
+    "ac": 37,
+    "af": 0.00024304688834294572,
+    "an": 152234
+   },
+   "joint": {
+    "ac": 862,
+    "an": 1612916,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117509090-G-A"
+  },
+  "error": null
+ },
+ "7-117509093-G-A": {
+  "data": {
+   "exome": {
+    "ac": 45647,
+    "af": 0.03127963709124798,
+    "an": 1459320
+   },
+   "genome": {
+    "ac": 2830,
+    "af": 0.01858296670825399,
+    "an": 152290
+   },
+   "joint": {
+    "ac": 48477,
+    "an": 1611610,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 1043
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117509093-G-A"
+  },
+  "error": null
+ },
+ "7-117509122-G-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117509123-G-A": {
+  "data": {
+   "exome": {
+    "ac": 93,
+    "af": 6.45135332744156e-05,
+    "an": 1441558
+   },
+   "genome": {
+    "ac": 8,
+    "af": 5.259075191627552e-05,
+    "an": 152118
+   },
+   "joint": {
+    "ac": 101,
+    "an": 1593676,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117509123-G-A"
+  },
+  "error": null
+ },
+ "7-117509123-G-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117509135-A-G": {
+  "data": {
+   "exome": {
+    "ac": 20,
+    "af": 1.446962319654234e-05,
+    "an": 1382206
+   },
+   "genome": {
+    "ac": 2,
+    "af": 1.3143713361899004e-05,
+    "an": 152164
+   },
+   "joint": {
+    "ac": 22,
+    "an": 1534370,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117509135-A-G"
+  },
+  "error": null
+ },
+ "7-117509140-G-A": {
+  "data": {
+   "exome": {
+    "ac": 0,
+    "af": 0,
+    "an": 1361460
+   },
+   "genome": null,
+   "joint": {
+    "ac": 0,
+    "an": 1513700,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117509140-G-A"
+  },
+  "error": null
+ },
+ "7-117530899-G-A": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3821413515960277e-06,
+    "an": 1447030
+   },
+   "genome": null,
+   "joint": {
+    "ac": 2,
+    "an": 1599224,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117530899-G-A"
+  },
+  "error": null
+ },
+ "7-117530912-C-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117530918-A-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117530918-A-G": {
+  "data": {
+   "exome": {
+    "ac": 4,
+    "af": 2.7386905772611997e-06,
+    "an": 1460552
+   },
+   "genome": {
+    "ac": 2,
+    "af": 1.3142504172745074e-05,
+    "an": 152178
+   },
+   "joint": {
+    "ac": 6,
+    "an": 1612730,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117530918-A-G"
+  },
+  "error": null
+ },
+ "7-117530921-C-T": {
+  "data": {
+   "exome": {
+    "ac": 10,
+    "af": 6.845610936548032e-06,
+    "an": 1460790
+   },
+   "genome": null,
+   "joint": {
+    "ac": 10,
+    "an": 1613056,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117530921-C-T"
+  },
+  "error": null
+ },
+ "7-117530930-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117530930-T-G": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.843165593658301e-07,
+    "an": 1461312
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1613622,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117530930-T-G"
+  },
+  "error": null
+ },
+ "7-117530939-T-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117530948-C-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117530950-T-A": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.842210417128516e-07,
+    "an": 1461516
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1613846,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117530950-T-A"
+  },
+  "error": null
+ },
+ "7-117530950-T-C": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.842210417128516e-07,
+    "an": 1461516
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.569784248285286e-06,
+    "an": 152212
+   },
+   "joint": {
+    "ac": 2,
+    "an": 1613728,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117530950-T-C"
+  },
+  "error": null
+ },
+ "7-117530951-A-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117530953-G-C": {
+  "data": {
+   "exome": {
+    "ac": 26,
+    "af": 1.778984446202142e-05,
+    "an": 1461508
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.571943060685322e-06,
+    "an": 152162
+   },
+   "joint": {
+    "ac": 27,
+    "an": 1613670,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117530953-G-C"
+  },
+  "error": null
+ },
+ "7-117530953-G-T": {
+  "data": {
+   "exome": null,
+   "genome": {
+    "ac": 1,
+    "af": 6.571943060685322e-06,
+    "an": 152162
+   },
+   "joint": {
+    "ac": 1,
+    "an": 1613670,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117530953-G-T"
+  },
+  "error": null
+ },
+ "7-117530971-G-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117530974-C-T": {
+  "data": {
+   "exome": {
+    "ac": 149,
+    "af": 0.00010195660890950222,
+    "an": 1461406
+   },
+   "genome": {
+    "ac": 16,
+    "af": 0.00010514279706125882,
+    "an": 152174
+   },
+   "joint": {
+    "ac": 165,
+    "an": 1613580,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117530974-C-T"
+  },
+  "error": null
+ },
+ "7-117530975-G-C": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3685319757496133e-06,
+    "an": 1461420
+   },
+   "genome": null,
+   "joint": {
+    "ac": 2,
+    "an": 1613708,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117530975-G-C"
+  },
+  "error": null
+ },
+ "7-117530999-T-C": {
+  "data": {
+   "exome": {
+    "ac": 264,
+    "af": 0.000180637815705637,
+    "an": 1461488
+   },
+   "genome": {
+    "ac": 52,
+    "af": 0.0003413327731975004,
+    "an": 152344
+   },
+   "joint": {
+    "ac": 316,
+    "an": 1613832,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 2
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117530999-T-C"
+  },
+  "error": null
+ },
+ "7-117531002-G-A": {
+  "data": {
+   "exome": {
+    "ac": 6,
+    "af": 4.105483557538352e-06,
+    "an": 1461460
+   },
+   "genome": null,
+   "joint": {
+    "ac": 6,
+    "an": 1613744,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117531002-G-A"
+  },
+  "error": null
+ },
+ "7-117531035-T-C": {
+  "data": {
+   "exome": null,
+   "genome": {
+    "ac": 1,
+    "af": 6.5722022135177055e-06,
+    "an": 152156
+   },
+   "joint": {
+    "ac": 1,
+    "an": 1613688,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117531035-T-C"
+  },
+  "error": null
+ },
+ "7-117531041-A-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117531041-A-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117531047-C-A": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.842341504001401e-07,
+    "an": 1461488
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.573757559821194e-06,
+    "an": 152120
+   },
+   "joint": {
+    "ac": 2,
+    "an": 1613608,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117531047-C-A"
+  },
+  "error": null
+ },
+ "7-117531065-A-C": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.842472595897254e-07,
+    "an": 1461460
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1613718,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117531065-A-C"
+  },
+  "error": null
+ },
+ "7-117531068-T-A": {
+  "data": {
+   "exome": {
+    "ac": 4,
+    "af": 2.7370002750685276e-06,
+    "an": 1461454
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.572893387669252e-06,
+    "an": 152140
+   },
+   "joint": {
+    "ac": 5,
+    "an": 1613594,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117531068-T-A"
+  },
+  "error": null
+ },
+ "7-117531068-T-C": {
+  "data": {
+   "exome": {
+    "ac": 2229,
+    "af": 0.0015251954905121756,
+    "an": 1461452
+   },
+   "genome": {
+    "ac": 154,
+    "af": 0.0010114411065428417,
+    "an": 152258
+   },
+   "joint": {
+    "ac": 2383,
+    "an": 1613710,
+    "filters": [],
+    "homozygote_count": 12
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117531068-T-C"
+  },
+  "error": null
+ },
+ "7-117531070-G-A": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.842678607597016e-07,
+    "an": 1461416
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1613624,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117531070-G-A"
+  },
+  "error": null
+ },
+ "7-117531074-T-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117531074-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117531079-A-T": {
+  "data": {
+   "exome": {
+    "ac": 61,
+    "af": 4.1742738816367536e-05,
+    "an": 1461332
+   },
+   "genome": {
+    "ac": 5,
+    "af": 3.282950978975982e-05,
+    "an": 152302
+   },
+   "joint": {
+    "ac": 66,
+    "an": 1613634,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117531079-A-T"
+  },
+  "error": null
+ },
+ "7-117531088-G-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117531106-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117531109-A-G": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3714072558415093e-06,
+    "an": 1458356
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.570215897294385e-06,
+    "an": 152202
+   },
+   "joint": {
+    "ac": 3,
+    "an": 1610558,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117531109-A-G"
+  },
+  "error": null
+ },
+ "7-117534276-A-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117534280-T-C": {
+  "data": {
+   "exome": {
+    "ac": 6,
+    "af": 4.2895871701307465e-06,
+    "an": 1398736
+   },
+   "genome": null,
+   "joint": {
+    "ac": 6,
+    "an": 1551098,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117534280-T-C"
+  },
+  "error": null
+ },
+ "7-117534286-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117534295-G-A": {
+  "data": {
+   "exome": {
+    "ac": 752,
+    "af": 0.0005216599886788683,
+    "an": 1441552
+   },
+   "genome": {
+    "ac": 67,
+    "af": 0.00044044175650802,
+    "an": 152120
+   },
+   "joint": {
+    "ac": 819,
+    "an": 1593672,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117534295-G-A"
+  },
+  "error": null
+ },
+ "7-117534318-G-A": {
+  "data": {
+   "exome": {
+    "ac": 12,
+    "af": 8.254343848450248e-06,
+    "an": 1453780
+   },
+   "genome": null,
+   "joint": {
+    "ac": 12,
+    "an": 1605878,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117534318-G-A"
+  },
+  "error": null
+ },
+ "7-117534357-T-G": {
+  "data": {
+   "exome": {
+    "ac": 18,
+    "af": 1.3004633984576505e-05,
+    "an": 1384122
+   },
+   "genome": {
+    "ac": 10,
+    "af": 6.57099300846344e-05,
+    "an": 152184
+   },
+   "joint": {
+    "ac": 28,
+    "an": 1536306,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117534357-T-G"
+  },
+  "error": null
+ },
+ "7-117534360-G-A": {
+  "data": {
+   "exome": {
+    "ac": 0,
+    "af": 0,
+    "an": 1362770
+   },
+   "genome": null,
+   "joint": {
+    "ac": 0,
+    "an": 1515040,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117534360-G-A"
+  },
+  "error": null
+ },
+ "7-117534361-A-G": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 7.331270802480902e-07,
+    "an": 1364020
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1516294,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117534361-A-G"
+  },
+  "error": null
+ },
+ "7-117534363-G-A": {
+  "data": {
+   "exome": {
+    "ac": 0,
+    "af": 0,
+    "an": 1350814
+   },
+   "genome": null,
+   "joint": {
+    "ac": 0,
+    "an": 1503044,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117534363-G-A"
+  },
+  "error": null
+ },
+ "7-117535248-G-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117535263-C-T": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.840647125218045e-07,
+    "an": 1461850
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.574103292310929e-06,
+    "an": 152112
+   },
+   "joint": {
+    "ac": 2,
+    "an": 1613962,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117535263-C-T"
+  },
+  "error": null
+ },
+ "7-117535264-A-G": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.840609689860438e-07,
+    "an": 1461858
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1614064,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117535264-A-G"
+  },
+  "error": null
+ },
+ "7-117535265-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117535266-T-A": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.840600331085056e-07,
+    "an": 1461860
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1614100,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117535266-T-A"
+  },
+  "error": null
+ },
+ "7-117535281-C-T": {
+  "data": {
+   "exome": {
+    "ac": 7,
+    "af": 4.788426782902307e-06,
+    "an": 1461858
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.5977857830911945e-06,
+    "an": 151566
+   },
+   "joint": {
+    "ac": 8,
+    "an": 1613424,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117535281-C-T"
+  },
+  "error": null
+ },
+ "7-117535282-C-T": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3681219379720876e-06,
+    "an": 1461858
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.601357239048348e-06,
+    "an": 151484
+   },
+   "joint": {
+    "ac": 3,
+    "an": 1613342,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117535282-C-T"
+  },
+  "error": null
+ },
+ "7-117535285-T-G": {
+  "data": {
+   "exome": {
+    "ac": 218,
+    "af": 0.0001491246791767223,
+    "an": 1461864
+   },
+   "genome": {
+    "ac": 18,
+    "af": 0.0001183151916706105,
+    "an": 152136
+   },
+   "joint": {
+    "ac": 236,
+    "an": 1614000,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117535285-T-G"
+  },
+  "error": null
+ },
+ "7-117535318-A-G": {
+  "data": {
+   "exome": {
+    "ac": 2815,
+    "af": 0.0019256368967078793,
+    "an": 1461854
+   },
+   "genome": {
+    "ac": 515,
+    "af": 0.0033836611871066085,
+    "an": 152202
+   },
+   "joint": {
+    "ac": 3330,
+    "an": 1614056,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 67
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117535318-A-G"
+  },
+  "error": null
+ },
+ "7-117535344-G-A": {
+  "data": {
+   "exome": null,
+   "genome": {
+    "ac": 1,
+    "af": 6.575573061192283e-06,
+    "an": 152078
+   },
+   "joint": {
+    "ac": 1,
+    "an": 1613940,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117535344-G-A"
+  },
+  "error": null
+ },
+ "7-117535348-T-G": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.840572254912557e-07,
+    "an": 1461866
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1614122,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117535348-T-G"
+  },
+  "error": null
+ },
+ "7-117535363-T-A": {
+  "data": {
+   "exome": {
+    "ac": 30,
+    "af": 2.0521688688718818e-05,
+    "an": 1461868
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.574708411681942e-06,
+    "an": 152098
+   },
+   "joint": {
+    "ac": 31,
+    "an": 1613966,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117535363-T-A"
+  },
+  "error": null
+ },
+ "7-117535369-C-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117535379-G-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117540104-G-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117540108-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117540120-G-A": {
+  "data": {
+   "exome": {
+    "ac": 1325,
+    "af": 0.0009069428701285189,
+    "an": 1460952
+   },
+   "genome": {
+    "ac": 102,
+    "af": 0.0006702677128099988,
+    "an": 152178
+   },
+   "joint": {
+    "ac": 1427,
+    "an": 1613130,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117540120-G-A"
+  },
+  "error": null
+ },
+ "7-117540163-C-G": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.841995071026751e-07,
+    "an": 1461562
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1613870,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117540163-C-G"
+  },
+  "error": null
+ },
+ "7-117540170-G-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117540188-T-G": {
+  "data": {
+   "exome": {
+    "ac": 379,
+    "af": 0.0002592672655580882,
+    "an": 1461812
+   },
+   "genome": {
+    "ac": 61,
+    "af": 0.0004005621002587237,
+    "an": 152286
+   },
+   "joint": {
+    "ac": 440,
+    "an": 1614098,
+    "filters": [],
+    "homozygote_count": 3
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117540188-T-G"
+  },
+  "error": null
+ },
+ "7-117540230-C-T": {
+  "data": {
+   "exome": {
+    "ac": 33,
+    "af": 2.257413551321955e-05,
+    "an": 1461850
+   },
+   "genome": {
+    "ac": 14,
+    "af": 9.196489568553261e-05,
+    "an": 152232
+   },
+   "joint": {
+    "ac": 47,
+    "an": 1614082,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117540230-C-T"
+  },
+  "error": null
+ },
+ "7-117540231-G-T": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.0521969452364406e-06,
+    "an": 1461848
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.577043487411538e-06,
+    "an": 152044
+   },
+   "joint": {
+    "ac": 4,
+    "an": 1613892,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117540231-G-T"
+  },
+  "error": null
+ },
+ "7-117540237-T-A": {
+  "data": {
+   "exome": {
+    "ac": 6,
+    "af": 4.104405121203083e-06,
+    "an": 1461844
+   },
+   "genome": null,
+   "joint": {
+    "ac": 6,
+    "an": 1614108,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117540237-T-A"
+  },
+  "error": null
+ },
+ "7-117540243-C-T": {
+  "data": {
+   "exome": {
+    "ac": 17,
+    "af": 1.1629291037373805e-05,
+    "an": 1461826
+   },
+   "genome": {
+    "ac": 6,
+    "af": 3.939230799532544e-05,
+    "an": 152314
+   },
+   "joint": {
+    "ac": 23,
+    "an": 1614140,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117540243-C-T"
+  },
+  "error": null
+ },
+ "7-117540251-T-C": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.84094662282988e-07,
+    "an": 1461786
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1614106,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117540251-T-C"
+  },
+  "error": null
+ },
+ "7-117540267-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117540270-G-A": {
+  "data": {
+   "exome": {
+    "ac": 77,
+    "af": 5.267752325336384e-05,
+    "an": 1461724
+   },
+   "genome": {
+    "ac": 7,
+    "af": 4.601690792674108e-05,
+    "an": 152118
+   },
+   "joint": {
+    "ac": 84,
+    "an": 1613842,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117540270-G-A"
+  },
+  "error": null
+ },
+ "7-117540270-G-C": {
+  "data": {
+   "exome": {
+    "ac": 61,
+    "af": 4.1731544395522e-05,
+    "an": 1461724
+   },
+   "genome": {
+    "ac": 3,
+    "af": 1.972153196860332e-05,
+    "an": 152118
+   },
+   "joint": {
+    "ac": 64,
+    "an": 1613842,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117540270-G-C"
+  },
+  "error": null
+ },
+ "7-117540285-G-A": {
+  "data": {
+   "exome": {
+    "ac": 26,
+    "af": 1.778733733137946e-05,
+    "an": 1461714
+   },
+   "genome": null,
+   "joint": {
+    "ac": 26,
+    "an": 1613900,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117540285-G-A"
+  },
+  "error": null
+ },
+ "7-117540306-A-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117540311-T-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117540320-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117542074-T-G": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.895553057833004e-07,
+    "an": 1450210
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1602474,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117542074-T-G"
+  },
+  "error": null
+ },
+ "7-117548701-G-A": {
+  "data": {
+   "exome": {
+    "ac": 303,
+    "af": 0.00020737459654348296,
+    "an": 1461124
+   },
+   "genome": {
+    "ac": 18,
+    "af": 0.00011837276900211756,
+    "an": 152062
+   },
+   "joint": {
+    "ac": 321,
+    "an": 1613186,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117548701-G-A"
+  },
+  "error": null
+ },
+ "7-117548762-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117548786-A-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117548789-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117548795-C-A": {
+  "data": {
+   "exome": {
+    "ac": 89,
+    "af": 6.135713714492143e-05,
+    "an": 1450524
+   },
+   "genome": {
+    "ac": 12,
+    "af": 7.985413311683991e-05,
+    "an": 150274
+   },
+   "joint": {
+    "ac": 101,
+    "an": 1600798,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117548795-C-A"
+  },
+  "error": null
+ },
+ "7-117548797-G-T": {
+  "data": {
+   "exome": null,
+   "genome": {
+    "ac": 1,
+    "af": 6.572893387669252e-06,
+    "an": 152140
+   },
+   "joint": {
+    "ac": 1,
+    "an": 1610768,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117548797-G-T"
+  },
+  "error": null
+ },
+ "7-117548798-T-C": {
+  "data": {
+   "exome": {
+    "ac": 139,
+    "af": 9.540792723189343e-05,
+    "an": 1456902
+   },
+   "genome": {
+    "ac": 12,
+    "af": 7.903264048051846e-05,
+    "an": 151836
+   },
+   "joint": {
+    "ac": 151,
+    "an": 1608738,
+    "filters": [],
+    "homozygote_count": 1
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117548798-T-C"
+  },
+  "error": null
+ },
+ "7-117548800-G-C": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.855729401618226e-07,
+    "an": 1458634
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1610918,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117548800-G-C"
+  },
+  "error": null
+ },
+ "7-117548804-G-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117548819-G-A": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.0589632159358263e-06,
+    "an": 1457044
+   },
+   "genome": null,
+   "joint": {
+    "ac": 3,
+    "an": 1609242,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117548819-G-A"
+  },
+  "error": null
+ },
+ "7-117548821-A-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117548823-G-T": {
+  "data": {
+   "exome": {
+    "ac": 5,
+    "af": 3.4492606854646774e-06,
+    "an": 1449586
+   },
+   "genome": {
+    "ac": 7,
+    "af": 4.7861284323378184e-05,
+    "an": 146256
+   },
+   "joint": {
+    "ac": 12,
+    "an": 1595842,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117548823-G-T"
+  },
+  "error": null
+ },
+ "7-117559465-C-A": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3848765936467401e-06,
+    "an": 1444172
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.5731526154574255e-06,
+    "an": 152134
+   },
+   "joint": {
+    "ac": 3,
+    "an": 1596306,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559465-C-A"
+  },
+  "error": null
+ },
+ "7-117559471-T-C": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.0689198583203682e-06,
+    "an": 1450032
+   },
+   "genome": {
+    "ac": 3,
+    "af": 1.9716865807011317e-05,
+    "an": 152154
+   },
+   "joint": {
+    "ac": 6,
+    "an": 1602186,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559471-T-C"
+  },
+  "error": null
+ },
+ "7-117559479-G-A": {
+  "data": {
+   "exome": {
+    "ac": 616894,
+    "af": 0.42669125347048825,
+    "an": 1445762
+   },
+   "genome": {
+    "ac": 84699,
+    "af": 0.5573622700113184,
+    "an": 151964
+   },
+   "joint": {
+    "ac": 701593,
+    "an": 1597726,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 164304
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559479-G-A"
+  },
+  "error": null
+ },
+ "7-117559491-G-A": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.861948573812608e-07,
+    "an": 1457312
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1609530,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559491-G-A"
+  },
+  "error": null
+ },
+ "7-117559509-G-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117559509-G-T": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.850525640832422e-07,
+    "an": 1459742
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.579380222383052e-06,
+    "an": 151990
+   },
+   "joint": {
+    "ac": 2,
+    "an": 1611732,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559509-G-T"
+  },
+  "error": null
+ },
+ "7-117559510-G-A": {
+  "data": {
+   "exome": {
+    "ac": 0,
+    "af": 0,
+    "an": 1459864
+   },
+   "genome": null,
+   "joint": {
+    "ac": 0,
+    "an": 1612052,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559510-G-A"
+  },
+  "error": null
+ },
+ "7-117559546-C-T": {
+  "data": {
+   "exome": {
+    "ac": 4,
+    "af": 2.741182984928976e-06,
+    "an": 1459224
+   },
+   "genome": null,
+   "joint": {
+    "ac": 4,
+    "an": 1611376,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559546-C-T"
+  },
+  "error": null
+ },
+ "7-117559549-A-G": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.0551605080356776e-06,
+    "an": 1459740
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.5733254453427986e-06,
+    "an": 152130
+   },
+   "joint": {
+    "ac": 4,
+    "an": 1611870,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559549-A-G"
+  },
+  "error": null
+ },
+ "7-117559549-A-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117559557-T-C": {
+  "data": {
+   "exome": {
+    "ac": 0,
+    "af": 0,
+    "an": 1460070
+   },
+   "genome": null,
+   "joint": {
+    "ac": 0,
+    "an": 1612344,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559557-T-C"
+  },
+  "error": null
+ },
+ "7-117559561-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117559570-G-A": {
+  "data": {
+   "exome": {
+    "ac": 4,
+    "af": 2.7394145597144435e-06,
+    "an": 1460166
+   },
+   "genome": null,
+   "joint": {
+    "ac": 4,
+    "an": 1612314,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559570-G-A"
+  },
+  "error": null
+ },
+ "7-117559573-C-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117559576-T-C": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.05411638075649e-06,
+    "an": 1460482
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.569352655989279e-06,
+    "an": 152222
+   },
+   "joint": {
+    "ac": 4,
+    "an": 1612704,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559576-T-C"
+  },
+  "error": null
+ },
+ "7-117559587-A-C": {
+  "data": {
+   "exome": {
+    "ac": 6,
+    "af": 4.108665998323665e-06,
+    "an": 1460328
+   },
+   "genome": null,
+   "joint": {
+    "ac": 6,
+    "an": 1612486,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559587-A-C"
+  },
+  "error": null
+ },
+ "7-117559587-A-G": {
+  "data": {
+   "exome": {
+    "ac": 400,
+    "af": 0.00027391106655491094,
+    "an": 1460328
+   },
+   "genome": {
+    "ac": 52,
+    "af": 0.0003417500230024054,
+    "an": 152158
+   },
+   "joint": {
+    "ac": 452,
+    "an": 1612486,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559587-A-G"
+  },
+  "error": null
+ },
+ "7-117559588-T-C": {
+  "data": {
+   "exome": {
+    "ac": 6,
+    "af": 4.108739151216666e-06,
+    "an": 1460302
+   },
+   "genome": null,
+   "joint": {
+    "ac": 6,
+    "an": 1612494,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559588-T-C"
+  },
+  "error": null
+ },
+ "7-117559588-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117559594-T-G": {
+  "data": {
+   "exome": {
+    "ac": 1965,
+    "af": 0.0013462574044157242,
+    "an": 1459602
+   },
+   "genome": {
+    "ac": 137,
+    "af": 0.0009141255754987656,
+    "an": 149870
+   },
+   "joint": {
+    "ac": 2102,
+    "an": 1609472,
+    "filters": [],
+    "homozygote_count": 3
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559594-T-G"
+  },
+  "error": null
+ },
+ "7-117559609-A-G": {
+  "data": {
+   "exome": {
+    "ac": 13,
+    "af": 8.897235560471089e-06,
+    "an": 1461128
+   },
+   "genome": null,
+   "joint": {
+    "ac": 13,
+    "an": 1613384,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559609-A-G"
+  },
+  "error": null
+ },
+ "7-117559617-A-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117559621-A-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117559629-G-T": {
+  "data": {
+   "exome": {
+    "ac": 42,
+    "af": 2.8747866155410966e-05,
+    "an": 1460978
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.577389565629193e-06,
+    "an": 152036
+   },
+   "joint": {
+    "ac": 43,
+    "an": 1613014,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559629-G-T"
+  },
+  "error": null
+ },
+ "7-117559641-T-C": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.0541276325357384e-06,
+    "an": 1460474
+   },
+   "genome": {
+    "ac": 3,
+    "af": 1.9717902540980375e-05,
+    "an": 152146
+   },
+   "joint": {
+    "ac": 6,
+    "an": 1612620,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117559641-T-C"
+  },
+  "error": null
+ },
+ "7-117587799-A-C": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3711327201627809e-06,
+    "an": 1458648
+   },
+   "genome": null,
+   "joint": {
+    "ac": 2,
+    "an": 1610964,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117587799-A-C"
+  },
+  "error": null
+ },
+ "7-117587800-G-A": {
+  "data": {
+   "exome": {
+    "ac": 54,
+    "af": 3.7014949926998296e-05,
+    "an": 1458870
+   },
+   "genome": {
+    "ac": 10,
+    "af": 6.565815736947158e-05,
+    "an": 152304
+   },
+   "joint": {
+    "ac": 64,
+    "an": 1611174,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117587800-G-A"
+  },
+  "error": null
+ },
+ "7-117587800-G-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117587805-G-A": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.0583303373191757e-06,
+    "an": 1457492
+   },
+   "genome": null,
+   "joint": {
+    "ac": 3,
+    "an": 1609772,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117587805-G-A"
+  },
+  "error": null
+ },
+ "7-117587806-G-A": {
+  "data": {
+   "exome": {
+    "ac": 589,
+    "af": 0.0004041316110511127,
+    "an": 1457446
+   },
+   "genome": {
+    "ac": 42,
+    "af": 0.0002760615222821086,
+    "an": 152140
+   },
+   "joint": {
+    "ac": 631,
+    "an": 1609586,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117587806-G-A"
+  },
+  "error": null
+ },
+ "7-117587809-A-C": {
+  "data": {
+   "exome": {
+    "ac": 4,
+    "af": 2.7497645514102856e-06,
+    "an": 1454670
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.569784248285286e-06,
+    "an": 152212
+   },
+   "joint": {
+    "ac": 5,
+    "an": 1606882,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117587809-A-C"
+  },
+  "error": null
+ },
+ "7-117587817-A-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117587827-T-C": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.988471816890857e-07,
+    "an": 1430928
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.570906653700077e-06,
+    "an": 152186
+   },
+   "joint": {
+    "ac": 2,
+    "an": 1583114,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117587827-T-C"
+  },
+  "error": null
+ },
+ "7-117587829-G-A": {
+  "data": {
+   "exome": {
+    "ac": 23,
+    "af": 1.6152048360637317e-05,
+    "an": 1423968
+   },
+   "genome": {
+    "ac": 9,
+    "af": 5.9155262846551245e-05,
+    "an": 152142
+   },
+   "joint": {
+    "ac": 32,
+    "an": 1576110,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117587829-G-A"
+  },
+  "error": null
+ },
+ "7-117587832-A-G": {
+  "data": {
+   "exome": {
+    "ac": 0,
+    "af": 0,
+    "an": 1411992
+   },
+   "genome": null,
+   "joint": {
+    "ac": 0,
+    "an": 1564298,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117587832-A-G"
+  },
+  "error": null
+ },
+ "7-117587833-G-A": {
+  "data": {
+   "exome": {
+    "ac": 14,
+    "af": 9.981349136185528e-06,
+    "an": 1402616
+   },
+   "genome": null,
+   "joint": {
+    "ac": 14,
+    "an": 1554866,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117587833-G-A"
+  },
+  "error": null
+ },
+ "7-117587833-G-C": {
+  "data": {
+   "exome": {
+    "ac": 99,
+    "af": 7.058239746302623e-05,
+    "an": 1402616
+   },
+   "genome": {
+    "ac": 3,
+    "af": 1.971971708779218e-05,
+    "an": 152132
+   },
+   "joint": {
+    "ac": 102,
+    "an": 1554748,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117587833-G-C"
+  },
+  "error": null
+ },
+ "7-117590353-A-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117590355-C-A": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.068819986456125e-06,
+    "an": 1450102
+   },
+   "genome": {
+    "ac": 3,
+    "af": 1.9748795323485267e-05,
+    "an": 151908
+   },
+   "joint": {
+    "ac": 6,
+    "an": 1602010,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117590355-C-A"
+  },
+  "error": null
+ },
+ "7-117590357-G-A": {
+  "data": {
+   "exome": {
+    "ac": 239,
+    "af": 0.00016478190184514361,
+    "an": 1450402
+   },
+   "genome": {
+    "ac": 30,
+    "af": 0.00019719717087792181,
+    "an": 152132
+   },
+   "joint": {
+    "ac": 269,
+    "an": 1602534,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117590357-G-A"
+  },
+  "error": null
+ },
+ "7-117590360-T-A": {
+  "data": {
+   "exome": {
+    "ac": 9,
+    "af": 6.202883927500692e-06,
+    "an": 1450938
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.5754001130968816e-06,
+    "an": 152082
+   },
+   "joint": {
+    "ac": 10,
+    "an": 1603020,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117590360-T-A"
+  },
+  "error": null
+ },
+ "7-117590360-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117590360-T-G": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.892093252778547e-07,
+    "an": 1450938
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1603138,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117590360-T-G"
+  },
+  "error": null
+ },
+ "7-117590370-C-A": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.892311764073411e-07,
+    "an": 1450892
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1602872,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117590370-C-A"
+  },
+  "error": null
+ },
+ "7-117590378-T-G": {
+  "data": {
+   "exome": {
+    "ac": 61,
+    "af": 4.2026938578662714e-05,
+    "an": 1451450
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.575054244197515e-06,
+    "an": 152090
+   },
+   "joint": {
+    "ac": 62,
+    "an": 1603540,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117590378-T-G"
+  },
+  "error": null
+ },
+ "7-117590379-A-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117590385-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117590387-G-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117590394-C-A": {
+  "data": {
+   "exome": {
+    "ac": 8,
+    "af": 5.512869103814216e-06,
+    "an": 1451150
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.58154534684744e-06,
+    "an": 151940
+   },
+   "joint": {
+    "ac": 9,
+    "an": 1603090,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117590394-C-A"
+  },
+  "error": null
+ },
+ "7-117590400-G-C": {
+  "data": {
+   "exome": {
+    "ac": 10147,
+    "af": 0.006994197580050373,
+    "an": 1450774
+   },
+   "genome": {
+    "ac": 758,
+    "af": 0.004985595706336574,
+    "an": 152038
+   },
+   "joint": {
+    "ac": 10905,
+    "an": 1602812,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 52
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117590400-G-C"
+  },
+  "error": null
+ },
+ "7-117590408-G-T": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.891789260111289e-07,
+    "an": 1451002
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1603130,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117590408-G-T"
+  },
+  "error": null
+ },
+ "7-117590432-T-A": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.899882701994066e-07,
+    "an": 1449300
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1601546,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117590432-T-A"
+  },
+  "error": null
+ },
+ "7-117591936-G-A": {
+  "data": {
+   "exome": {
+    "ac": 0,
+    "af": 0,
+    "an": 1411404
+   },
+   "genome": null,
+   "joint": {
+    "ac": 0,
+    "an": 1563642,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117591936-G-A"
+  },
+  "error": null
+ },
+ "7-117591948-T-C": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.982391804347796e-07,
+    "an": 1432174
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1584504,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117591948-T-C"
+  },
+  "error": null
+ },
+ "7-117591968-A-T": {
+  "data": {
+   "exome": {
+    "ac": 10,
+    "af": 6.930074165653721e-06,
+    "an": 1442986
+   },
+   "genome": {
+    "ac": 2,
+    "af": 1.3134218579665603e-05,
+    "an": 152274
+   },
+   "joint": {
+    "ac": 12,
+    "an": 1595260,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117591968-A-T"
+  },
+  "error": null
+ },
+ "7-117591969-T-C": {
+  "data": {
+   "exome": {
+    "ac": 0,
+    "af": 0,
+    "an": 1442904
+   },
+   "genome": null,
+   "joint": {
+    "ac": 0,
+    "an": 1595188,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117591969-T-C"
+  },
+  "error": null
+ },
+ "7-117591974-G-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117591978-C-T": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.914453004537264e-07,
+    "an": 1446246
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1598498,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117591978-C-T"
+  },
+  "error": null
+ },
+ "7-117591993-A-G": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.929901276626413e-07,
+    "an": 1443022
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.569525286102826e-06,
+    "an": 152218
+   },
+   "joint": {
+    "ac": 2,
+    "an": 1595240,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117591993-A-G"
+  },
+  "error": null
+ },
+ "7-117591996-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117592004-G-A": {
+  "data": {
+   "exome": {
+    "ac": 4,
+    "af": 2.7762392785109364e-06,
+    "an": 1440798
+   },
+   "genome": {
+    "ac": 2,
+    "af": 1.3134391089629086e-05,
+    "an": 152272
+   },
+   "joint": {
+    "ac": 6,
+    "an": 1593070,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117592004-G-A"
+  },
+  "error": null
+ },
+ "7-117592020-T-C": {
+  "data": {
+   "exome": {
+    "ac": 10,
+    "af": 6.9395771021713935e-06,
+    "an": 1441010
+   },
+   "genome": {
+    "ac": 21,
+    "af": 0.00013798359966358284,
+    "an": 152192
+   },
+   "joint": {
+    "ac": 31,
+    "an": 1593202,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117592020-T-C"
+  },
+  "error": null
+ },
+ "7-117592023-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117592026-A-C": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.929469091796063e-07,
+    "an": 1443112
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1595456,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117592026-A-C"
+  },
+  "error": null
+ },
+ "7-117592049-G-A": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.376388604052914e-06,
+    "an": 1453078
+   },
+   "genome": null,
+   "joint": {
+    "ac": 2,
+    "an": 1605262,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117592049-G-A"
+  },
+  "error": null
+ },
+ "7-117592050-G-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117592065-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117592169-C-T": {
+  "data": {
+   "exome": {
+    "ac": 12351,
+    "af": 0.008450432476590435,
+    "an": 1461582
+   },
+   "genome": {
+    "ac": 921,
+    "af": 0.006047910483044837,
+    "an": 152284
+   },
+   "joint": {
+    "ac": 13272,
+    "an": 1613866,
+    "filters": [],
+    "homozygote_count": 60
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117592169-C-T"
+  },
+  "error": null
+ },
+ "7-117592427-G-A": {
+  "data": {
+   "exome": {
+    "ac": 2814,
+    "af": 0.0019275107985812863,
+    "an": 1459914
+   },
+   "genome": {
+    "ac": 260,
+    "af": 0.001707493268536153,
+    "an": 152270
+   },
+   "joint": {
+    "ac": 3074,
+    "an": 1612184,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 6
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117592427-G-A"
+  },
+  "error": null
+ },
+ "7-117592588-A-G": {
+  "data": {
+   "exome": {
+    "ac": 1314,
+    "af": 0.0009552945418802871,
+    "an": 1375492
+   },
+   "genome": {
+    "ac": 68,
+    "af": 0.0004462879344744303,
+    "an": 152368
+   },
+   "joint": {
+    "ac": 1382,
+    "an": 1527860,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 7
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117592588-A-G"
+  },
+  "error": null
+ },
+ "7-117594945-G-T": {
+  "data": {
+   "exome": {
+    "ac": 597,
+    "af": 0.00040869136613817466,
+    "an": 1460760
+   },
+   "genome": {
+    "ac": 58,
+    "af": 0.000381262900490383,
+    "an": 152126
+   },
+   "joint": {
+    "ac": 655,
+    "an": 1612886,
+    "filters": [],
+    "homozygote_count": 2
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117594945-G-T"
+  },
+  "error": null
+ },
+ "7-117603612-A-G": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.0523598033018364e-06,
+    "an": 1461732
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.569784248285286e-06,
+    "an": 152212
+   },
+   "joint": {
+    "ac": 4,
+    "an": 1613944,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117603612-A-G"
+  },
+  "error": null
+ },
+ "7-117603624-A-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117603632-G-A": {
+  "data": {
+   "exome": {
+    "ac": 130,
+    "af": 8.89335228757544e-05,
+    "an": 1461766
+   },
+   "genome": {
+    "ac": 17,
+    "af": 0.0001117289062397308,
+    "an": 152154
+   },
+   "joint": {
+    "ac": 147,
+    "an": 1613920,
+    "filters": [],
+    "homozygote_count": 2
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117603632-G-A"
+  },
+  "error": null
+ },
+ "7-117603654-T-C": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3681986843401451e-06,
+    "an": 1461776
+   },
+   "genome": null,
+   "joint": {
+    "ac": 2,
+    "an": 1614120,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117603654-T-C"
+  },
+  "error": null
+ },
+ "7-117603708-C-T": {
+  "data": {
+   "exome": {
+    "ac": 61,
+    "af": 4.1731544395522e-05,
+    "an": 1461724
+   },
+   "genome": {
+    "ac": 5,
+    "af": 3.283252784198361e-05,
+    "an": 152288
+   },
+   "joint": {
+    "ac": 66,
+    "an": 1614012,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117603708-C-T"
+  },
+  "error": null
+ },
+ "7-117603730-G-C": {
+  "data": {
+   "exome": {
+    "ac": 73,
+    "af": 4.994089187591672e-05,
+    "an": 1461728
+   },
+   "genome": {
+    "ac": 11,
+    "af": 7.223156125236394e-05,
+    "an": 152288
+   },
+   "joint": {
+    "ac": 84,
+    "an": 1614016,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117603730-G-C"
+  },
+  "error": null
+ },
+ "7-117603735-A-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117603774-T-C": {
+  "data": {
+   "exome": {
+    "ac": 2022,
+    "af": 0.0013835138789295351,
+    "an": 1461496
+   },
+   "genome": {
+    "ac": 158,
+    "af": 0.0010373716416734512,
+    "an": 152308
+   },
+   "joint": {
+    "ac": 2180,
+    "an": 1613804,
+    "filters": [],
+    "homozygote_count": 1
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117603774-T-C"
+  },
+  "error": null
+ },
+ "7-117603782-G-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117606674-G-A": {
+  "data": {
+   "exome": {
+    "ac": 8,
+    "af": 5.8648102587261045e-06,
+    "an": 1364068
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.586747464102226e-06,
+    "an": 151820
+   },
+   "joint": {
+    "ac": 9,
+    "an": 1515888,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117606674-G-A"
+  },
+  "error": null
+ },
+ "7-117606701-A-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117606742-G-T": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 7.062755406892401e-07,
+    "an": 1415878
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1567808,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117606742-G-T"
+  },
+  "error": null
+ },
+ "7-117606743-A-G": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 7.074307106990406e-07,
+    "an": 1413566
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1565766,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117606743-A-G"
+  },
+  "error": null
+ },
+ "7-117610521-G-C": {
+  "data": {
+   "exome": {
+    "ac": 2617,
+    "af": 0.001791898727936776,
+    "an": 1460462
+   },
+   "genome": {
+    "ac": 320,
+    "af": 0.002111820917586189,
+    "an": 151528
+   },
+   "joint": {
+    "ac": 2937,
+    "an": 1611990,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 9
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117610521-G-C"
+  },
+  "error": null
+ },
+ "7-117610538-G-A": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.843680750505405e-07,
+    "an": 1461202
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1613178,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117610538-G-A"
+  },
+  "error": null
+ },
+ "7-117610544-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117610547-C-A": {
+  "data": {
+   "exome": {
+    "ac": 6,
+    "af": 4.106444517143722e-06,
+    "an": 1461118
+   },
+   "genome": null,
+   "joint": {
+    "ac": 6,
+    "an": 1613264,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117610547-C-A"
+  },
+  "error": null
+ },
+ "7-117610553-T-A": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.843109399421347e-07,
+    "an": 1461324
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1613634,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117610553-T-A"
+  },
+  "error": null
+ },
+ "7-117610568-C-T": {
+  "data": {
+   "exome": {
+    "ac": 30,
+    "af": 2.053101414997495e-05,
+    "an": 1461204
+   },
+   "genome": {
+    "ac": 2,
+    "af": 1.3146823727387464e-05,
+    "an": 152128
+   },
+   "joint": {
+    "ac": 32,
+    "an": 1613332,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117610568-C-T"
+  },
+  "error": null
+ },
+ "7-117610592-C-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117610610-T-C": {
+  "data": {
+   "exome": {
+    "ac": 789,
+    "af": 0.00053989103644025,
+    "an": 1461406
+   },
+   "genome": {
+    "ac": 58,
+    "af": 0.00038091735406924814,
+    "an": 152264
+   },
+   "joint": {
+    "ac": 847,
+    "an": 1613670,
+    "filters": [],
+    "homozygote_count": 1
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117610610-T-C"
+  },
+  "error": null
+ },
+ "7-117610637-C-A": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.843053206107288e-07,
+    "an": 1461336
+   },
+   "genome": {
+    "ac": 2,
+    "af": 1.3149416823363884e-05,
+    "an": 152098
+   },
+   "joint": {
+    "ac": 3,
+    "an": 1613434,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117610637-C-A"
+  },
+  "error": null
+ },
+ "7-117610661-A-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117611599-C-T": {
+  "data": {
+   "exome": {
+    "ac": 37,
+    "af": 2.5377960133282302e-05,
+    "an": 1457958
+   },
+   "genome": {
+    "ac": 2,
+    "af": 1.3151837969356217e-05,
+    "an": 152070
+   },
+   "joint": {
+    "ac": 39,
+    "an": 1610028,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611599-C-T"
+  },
+  "error": null
+ },
+ "7-117611601-C-G": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3714937761612437e-06,
+    "an": 1458264
+   },
+   "genome": null,
+   "joint": {
+    "ac": 2,
+    "an": 1610428,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611601-C-G"
+  },
+  "error": null
+ },
+ "7-117611622-G-C": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3687773669924814e-06,
+    "an": 1461158
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.57133845021554e-06,
+    "an": 152176
+   },
+   "joint": {
+    "ac": 3,
+    "an": 1613334,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611622-G-C"
+  },
+  "error": null
+ },
+ "7-117611635-T-C": {
+  "data": {
+   "exome": {
+    "ac": 5,
+    "af": 3.421456363429832e-06,
+    "an": 1461366
+   },
+   "genome": null,
+   "joint": {
+    "ac": 5,
+    "an": 1613598,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611635-T-C"
+  },
+  "error": null
+ },
+ "7-117611635-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117611637-C-T": {
+  "data": {
+   "exome": {
+    "ac": 25,
+    "af": 1.7108124716860536e-05,
+    "an": 1461294
+   },
+   "genome": {
+    "ac": 10,
+    "af": 6.575486586007364e-05,
+    "an": 152080
+   },
+   "joint": {
+    "ac": 35,
+    "an": 1613374,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611637-C-T"
+  },
+  "error": null
+ },
+ "7-117611638-G-A": {
+  "data": {
+   "exome": {
+    "ac": 60,
+    "af": 4.105843162265659e-05,
+    "an": 1461332
+   },
+   "genome": {
+    "ac": 2,
+    "af": 1.3157721608926199e-05,
+    "an": 152002
+   },
+   "joint": {
+    "ac": 62,
+    "an": 1613334,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611638-G-A"
+  },
+  "error": null
+ },
+ "7-117611638-G-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117611640-G-C": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3685919105269352e-06,
+    "an": 1461356
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.5752271740988655e-06,
+    "an": 152086
+   },
+   "joint": {
+    "ac": 3,
+    "an": 1613442,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611640-G-C"
+  },
+  "error": null
+ },
+ "7-117611650-G-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117611671-T-C": {
+  "data": {
+   "exome": {
+    "ac": 4,
+    "af": 2.7370901720671735e-06,
+    "an": 1461406
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.574276172193441e-06,
+    "an": 152108
+   },
+   "joint": {
+    "ac": 5,
+    "an": 1613514,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611671-T-C"
+  },
+  "error": null
+ },
+ "7-117611674-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117611695-A-C": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3685301028724078e-06,
+    "an": 1461422
+   },
+   "genome": null,
+   "joint": {
+    "ac": 2,
+    "an": 1613584,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611695-A-C"
+  },
+  "error": null
+ },
+ "7-117611698-C-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117611700-G-C": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.842912726859664e-07,
+    "an": 1461366
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1613474,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611700-G-C"
+  },
+  "error": null
+ },
+ "7-117611703-A-G": {
+  "data": {
+   "exome": {
+    "ac": 5,
+    "af": 3.4212362979486267e-06,
+    "an": 1461460
+   },
+   "genome": null,
+   "joint": {
+    "ac": 5,
+    "an": 1613632,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611703-A-G"
+  },
+  "error": null
+ },
+ "7-117611733-T-C": {
+  "data": {
+   "exome": {
+    "ac": 9,
+    "af": 6.158200053918463e-06,
+    "an": 1461466
+   },
+   "genome": null,
+   "joint": {
+    "ac": 9,
+    "an": 1613628,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611733-T-C"
+  },
+  "error": null
+ },
+ "7-117611735-G-C": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.0527333513061544e-06,
+    "an": 1461466
+   },
+   "genome": null,
+   "joint": {
+    "ac": 3,
+    "an": 1613390,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611735-G-C"
+  },
+  "error": null
+ },
+ "7-117611740-A-C": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3684926464047646e-06,
+    "an": 1461462
+   },
+   "genome": null,
+   "joint": {
+    "ac": 2,
+    "an": 1613586,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611740-A-C"
+  },
+  "error": null
+ },
+ "7-117611743-T-A": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.052741778769176e-06,
+    "an": 1461460
+   },
+   "genome": {
+    "ac": 3,
+    "af": 1.9737101803971104e-05,
+    "an": 151998
+   },
+   "joint": {
+    "ac": 6,
+    "an": 1613458,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611743-T-A"
+  },
+  "error": null
+ },
+ "7-117611743-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117611751-G-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117611752-A-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117611794-C-T": {
+  "data": {
+   "exome": {
+    "ac": 32,
+    "af": 2.194176381611156e-05,
+    "an": 1458406
+   },
+   "genome": {
+    "ac": 2,
+    "af": 1.3179745367319504e-05,
+    "an": 151748
+   },
+   "joint": {
+    "ac": 34,
+    "an": 1610154,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117611794-C-T"
+  },
+  "error": null
+ },
+ "7-117614660-A-G": {
+  "data": {
+   "exome": {
+    "ac": 223,
+    "af": 0.00015269872746495462,
+    "an": 1460392
+   },
+   "genome": {
+    "ac": 16,
+    "af": 0.0001051566176373937,
+    "an": 152154
+   },
+   "joint": {
+    "ac": 239,
+    "an": 1612546,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117614660-A-G"
+  },
+  "error": null
+ },
+ "7-117614664-T-A": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117627528-T-C": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.0535455147827898e-06,
+    "an": 1460888
+   },
+   "genome": null,
+   "joint": {
+    "ac": 3,
+    "an": 1613186,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117627528-T-C"
+  },
+  "error": null
+ },
+ "7-117627529-C-T": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.0535876861406106e-06,
+    "an": 1460858
+   },
+   "genome": null,
+   "joint": {
+    "ac": 3,
+    "an": 1613090,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117627529-C-T"
+  },
+  "error": null
+ },
+ "7-117627538-G-T": {
+  "data": {
+   "exome": {
+    "ac": 1170,
+    "af": 0.0008008597263387021,
+    "an": 1460930
+   },
+   "genome": {
+    "ac": 102,
+    "af": 0.0006700915791824883,
+    "an": 152218
+   },
+   "joint": {
+    "ac": 1272,
+    "an": 1613148,
+    "filters": [
+     "discrepant_frequencies"
+    ],
+    "homozygote_count": 1
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117627538-G-T"
+  },
+  "error": null
+ },
+ "7-117627753-A-G": {
+  "data": {
+   "exome": {
+    "ac": 11,
+    "af": 7.535433664207375e-06,
+    "an": 1459770
+   },
+   "genome": null,
+   "joint": {
+    "ac": 11,
+    "an": 1612058,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117627753-A-G"
+  },
+  "error": null
+ },
+ "7-117627758-T-G": {
+  "data": {
+   "exome": {
+    "ac": 11749,
+    "af": 0.008051098331807493,
+    "an": 1459304
+   },
+   "genome": {
+    "ac": 861,
+    "af": 0.0056545039010166285,
+    "an": 152268
+   },
+   "joint": {
+    "ac": 12610,
+    "an": 1611572,
+    "filters": [],
+    "homozygote_count": 76
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117627758-T-G"
+  },
+  "error": null
+ },
+ "7-117642439-T-G": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.053213827163198e-06,
+    "an": 1461124
+   },
+   "genome": null,
+   "joint": {
+    "ac": 3,
+    "an": 1613402,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117642439-T-G"
+  },
+  "error": null
+ },
+ "7-117642451-G-A": {
+  "data": {
+   "exome": {
+    "ac": 6,
+    "af": 4.105815065877803e-06,
+    "an": 1461342
+   },
+   "genome": {
+    "ac": 2,
+    "af": 1.313508117480166e-05,
+    "an": 152264
+   },
+   "joint": {
+    "ac": 8,
+    "an": 1613606,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117642451-G-A"
+  },
+  "error": null
+ },
+ "7-117642465-G-A": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3685825453719328e-06,
+    "an": 1461366
+   },
+   "genome": null,
+   "joint": {
+    "ac": 2,
+    "an": 1613634,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117642465-G-A"
+  },
+  "error": null
+ },
+ "7-117642466-G-A": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.052871008534469e-06,
+    "an": 1461368
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.574103292310929e-06,
+    "an": 152112
+   },
+   "joint": {
+    "ac": 4,
+    "an": 1613480,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117642466-G-A"
+  },
+  "error": null
+ },
+ "7-117642472-G-A": {
+  "data": {
+   "exome": {
+    "ac": 14,
+    "af": 9.579789381487742e-06,
+    "an": 1461410
+   },
+   "genome": {
+    "ac": 2,
+    "af": 1.3129562522976734e-05,
+    "an": 152328
+   },
+   "joint": {
+    "ac": 16,
+    "an": 1613738,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117642472-G-A"
+  },
+  "error": null
+ },
+ "7-117642483-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117642514-G-T": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117642526-T-A": {
+  "data": {
+   "exome": {
+    "ac": 13,
+    "af": 8.895713497808233e-06,
+    "an": 1461378
+   },
+   "genome": null,
+   "joint": {
+    "ac": 13,
+    "an": 1613610,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117642526-T-A"
+  },
+  "error": null
+ },
+ "7-117642528-G-T": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.3685862914185533e-06,
+    "an": 1461362
+   },
+   "genome": null,
+   "joint": {
+    "ac": 2,
+    "an": 1613598,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117642528-G-T"
+  },
+  "error": null
+ },
+ "7-117642564-T-C": {
+  "data": {
+   "exome": {
+    "ac": 5,
+    "af": 3.421774806156457e-06,
+    "an": 1461230
+   },
+   "genome": {
+    "ac": 1,
+    "af": 6.5733254453427986e-06,
+    "an": 152130
+   },
+   "joint": {
+    "ac": 6,
+    "an": 1613360,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117642564-T-C"
+  },
+  "error": null
+ },
+ "7-117642564-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117642568-G-T": {
+  "data": {
+   "exome": {
+    "ac": 5,
+    "af": 3.4218169574298595e-06,
+    "an": 1461212
+   },
+   "genome": null,
+   "joint": {
+    "ac": 5,
+    "an": 1613476,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117642568-G-T"
+  },
+  "error": null
+ },
+ "7-117642569-G-C": {
+  "data": {
+   "exome": {
+    "ac": 1,
+    "af": 6.843540245491476e-07,
+    "an": 1461232
+   },
+   "genome": null,
+   "joint": {
+    "ac": 1,
+    "an": 1613502,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117642569-G-C"
+  },
+  "error": null
+ },
+ "7-117652877-C-G": {
+  "data": {
+   "exome": {
+    "ac": 228,
+    "af": 0.00015769008917789517,
+    "an": 1445874
+   },
+   "genome": {
+    "ac": 24,
+    "af": 0.00015770175968880186,
+    "an": 152186
+   },
+   "joint": {
+    "ac": 252,
+    "an": 1598060,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117652877-C-G"
+  },
+  "error": null
+ },
+ "7-117652924-C-A": {
+  "data": {
+   "exome": {
+    "ac": 0,
+    "af": 0,
+    "an": 1441950
+   },
+   "genome": null,
+   "joint": {
+    "ac": 0,
+    "an": 1594194,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117652924-C-A"
+  },
+  "error": null
+ },
+ "7-117664695-T-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117664728-T-C": {
+  "data": {
+   "exome": {
+    "ac": 5,
+    "af": 3.4205622309727804e-06,
+    "an": 1461748
+   },
+   "genome": null,
+   "joint": {
+    "ac": 5,
+    "an": 1614066,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117664728-T-C"
+  },
+  "error": null
+ },
+ "7-117664770-G-A": {
+  "data": {
+   "exome": {
+    "ac": 2,
+    "af": 1.368254845674536e-06,
+    "an": 1461716
+   },
+   "genome": null,
+   "joint": {
+    "ac": 2,
+    "an": 1613992,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117664770-G-A"
+  },
+  "error": null
+ },
+ "7-117664785-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117664821-T-A": {
+  "data": {
+   "exome": {
+    "ac": 3,
+    "af": 2.052354187076189e-06,
+    "an": 1461736
+   },
+   "genome": null,
+   "joint": {
+    "ac": 3,
+    "an": 1614030,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117664821-T-A"
+  },
+  "error": null
+ },
+ "7-117664847-C-A": {
+  "data": {
+   "exome": {
+    "ac": 322,
+    "af": 0.00022030199161210428,
+    "an": 1461630
+   },
+   "genome": {
+    "ac": 10,
+    "af": 6.572374993427625e-05,
+    "an": 152152
+   },
+   "joint": {
+    "ac": 332,
+    "an": 1613782,
+    "filters": [],
+    "homozygote_count": 1
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117664847-C-A"
+  },
+  "error": null
+ },
+ "7-117664848-A-C": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117665515-T-G": {
+  "data": null,
+  "error": "Variant not found"
+ },
+ "7-117666942-C-T": {
+  "data": {
+   "exome": {
+    "ac": 27,
+    "af": 1.8470884413309983e-05,
+    "an": 1461760
+   },
+   "genome": {
+    "ac": 3,
+    "af": 1.9717643347267134e-05,
+    "an": 152148
+   },
+   "joint": {
+    "ac": 30,
+    "an": 1613908,
+    "filters": [],
+    "homozygote_count": 0
+   },
+   "reference_genome": "GRCh38",
+   "variant_id": "7-117666942-C-T"
+  },
+  "error": null
+ }
+}

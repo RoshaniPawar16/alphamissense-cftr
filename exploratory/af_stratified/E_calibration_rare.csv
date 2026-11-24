@@ -1,0 +1,13 @@
+bin,bin_lo,bin_hi,n,n_pos,n_neg,mean_predicted,observed_fraction_positive,calibration_gap_obs_minus_pred,value,stratum,interpretation,binning_source,n_category_c_excluded
+1,0.0,0.1,1,1,0,0.0772,1.0,0.9228,,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
+2,0.1,0.2,1,0,1,0.1493,0.0,-0.1493,,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
+3,0.2,0.3,0,0,0,,,,,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
+4,0.3,0.4,6,3,3,0.358267,0.5,0.141733,,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
+5,0.4,0.5,5,5,0,0.4649,1.0,0.5351,,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
+6,0.5,0.6,10,9,1,0.56295,0.9,0.33705,,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
+7,0.6,0.7,11,10,1,0.645055,0.909091,0.264036,,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
+8,0.7,0.8,24,24,0,0.768858,1.0,0.231142,,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
+9,0.8,0.9,35,34,1,0.858791,0.971429,0.112637,,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
+10,0.9,1.0,133,133,0,0.960921,1.0,0.039079,,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
+brier_score,,,226,219,7,,,,0.047049,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
+brier_score_base_rate_model,,,226,219,7,,,,0.030014,"AF < 1e-4, including (a) and (b)",not interpretable (< 10 non-CF-causing variants),scripts/paper/p3b_calibration.py lines 41-43; Brier lines 63-66,0
