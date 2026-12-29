@@ -10,7 +10,7 @@ But it raises a question. What are those 2,132 variants?
 
 AlphaMissense predicts pathogenicity for every possible human missense variant. It was built from protein structure and evolutionary data, not from CFTR2. That independence matters. If its predictions agree with CFTR2 on the variants we do have labels for, we can apply it to the ones we do not.
 
-We checked that first. AUC 0.9550 on 257 unique labelled CFTR variants (`results/phase1/am_validation_metrics.csv`). Good enough to use. We then ran it on the unclassified variants and found 489 unique variants (rows: 628) predicted likely pathogenic with no clinical classification anywhere. We also looked at the 72 variants CFTR2 itself marks as uncertain. That turned out to be the most interesting part.
+We checked that first. AUC 0.955 (95% CI 0.914–0.987) on 257 unique labelled CFTR variants (224 CF-causing, 33 non-CF-causing; `results/phase1/am_validation_metrics.csv`, `results/paper/auc_ci_clean.csv`), outperforming PolyPhen-2 (0.812), CADD (0.750), and SIFT (0.671) via paired DeLong tests. Ranking accuracy did not imply safe probability calibration: 12 of 13 labelled variants in AlphaMissense's ambiguous band (`0.34–0.564`) are CF-causing (`results/paper/am_class_by_label_clean.csv`; ECE 0.102, `results/paper/calibration_clean.csv`). We then ran it on the unclassified variants and found 489 unique variants (rows: 628) predicted likely pathogenic with no clinical classification anywhere. We also looked at the 72 variants CFTR2 itself marks as uncertain. That turned out to be the most interesting part.
 
 Requires `cftr2_results.csv` from `cftr2_scraper.ipynb`.
 
@@ -58,14 +58,16 @@ AlphaMissense is a pathogenicity predictor from Google DeepMind. It assigns a sc
 
 | Metric | Value |
 |---|---|
-| Variants used (unique) | 257 |
-| AUC | 0.9550 |
-| Average Precision | 0.9924 |
+| Variants used (unique) | 257 (224 CF-causing / 33 Non CF-causing) |
+| AUC (95% bootstrap CI) | 0.9550 (0.914–0.987) |
+| Average Precision (95% bootstrap CI) | 0.9924 (0.985–0.998) |
 | Accuracy (threshold 0.564) | 0.926 |
 | CF-causing F1 (threshold 0.564) | 0.957 |
 | Non CF-causing F1 (threshold 0.564) | 0.740 |
+| Expected Calibration Error / Brier | 0.102 / 0.054 |
+| Ambiguous band (0.34–0.564) labelled variants | 12 of 13 CF-causing |
 
-Source: `results/phase1/am_validation_metrics.csv`. AlphaMissense agrees with CFTR2 clinical classifications at AUC 0.9550. The weaker F1 on Non CF-causing is expected. Only 33 such unique variants were available.
+Source: `results/phase1/am_validation_metrics.csv`, `results/paper/auc_ci_clean.csv`, `results/paper/calibration_clean.csv`, and `results/paper/am_class_by_label_clean.csv`. AlphaMissense agrees with CFTR2 clinical classifications at AUC 0.9550 (95% CI 0.914–0.987), but its raw scores should not be read as calibrated probabilities: 12 of 13 labelled variants in the ambiguous range are CF-causing. The weaker F1 on Non CF-causing is expected. Only 33 such unique variants were available.
 
 **Self-audit correction.** After removing 33 duplicated rows (one-to-many merge on protein variant name), AUC is 0.955 on 257 unique variants (`results/phase1/am_validation_metrics.csv`). The class split is 224 CF-causing vs 33 Non CF-causing. The comparator and ensemble tables below were re-run on 2026-10-29 after the protein-name extractor fix (`results/phase1/benchmark_metrics_dedup.csv`, `delong_tests_dedup.csv`); the superseded 286-row and 254-variant values are listed in `docs/AUDIT_RECORD.md`, Corrections (2026-10), items 9 and 14.
 
@@ -75,20 +77,18 @@ Note on class imbalance: 224 CF-causing vs 33 Non CF-causing unique variants (ro
 
 We benchmarked AlphaMissense against three predictors on the 257 unique validation variants, all of which have all four scores (`results/phase1/benchmark_metrics_dedup.csv`). Before the 2026-10-29 extractor fix, five variants lacked a CADD v1.7 score because CADD was queried at frameshift coordinates (`docs/AUDIT_RECORD.md`, Corrections 14). CADD scores were fetched via the REST API. SIFT and PolyPhen were extracted from the CSQ field of the VCF.
 
-| Predictor | AUC (ROC) | Average Precision (PR) |
-|---|---|---|
-| AlphaMissense | 0.955 | 0.992 |
-| PolyPhen | 0.812 | 0.957 |
-| CADD | 0.750 | 0.934 |
-| SIFT | 0.671 | 0.912 |
+| Predictor | AUC (95% CI) | Average Precision (95% CI) | Paired DeLong vs AlphaMissense |
+|---|---|---|---|
+| AlphaMissense | 0.955 (0.914–0.987) | 0.992 (0.985–0.998) | reference |
+| PolyPhen-2 | 0.812 (0.723–0.891) | 0.957 (0.924–0.982) | Z = 3.49, p = 0.0005 |
+| CADD | 0.750 (0.631–0.854) | 0.934 (0.888–0.972) | Z = 3.82, p = 0.0001 |
+| SIFT | 0.671 (0.578–0.758) | 0.912 (0.873–0.946) | Z = 6.29, p < 0.0001 |
 
 The PR curve is the more informative metric here. The 257-variant benchmark set is 224 CF-causing vs 33 Non CF-causing (`benchmark_metrics_dedup.csv`, columns n_pos / n_neg) -- ROC is optimistic on imbalanced data. On PR, AlphaMissense leads by 4 points over PolyPhen and maintains clean precision across the full recall range. CADD's curve is jagged at low recall -- it makes confident wrong calls at high score thresholds.
 
 CADD and PolyPhen are gene-agnostic. SIFT uses sequence conservation but no structural context. AlphaMissense draws on protein language model representations trained on evolutionary data across the full proteome. On a well-studied gene with a known 3D structure, that depth of representation is the advantage.
 
-![ROC curve comparison -- 4 predictors](archive/superseded-2026-10/figures/roc_4way.png)
-
-![Precision-recall curve -- 4 predictors](archive/superseded-2026-10/figures/pr_4way.png)
+![Four-predictor ROC curves and AlphaMissense calibration on 257 unique CFTR2-labelled variants](figures/paper/preview/Fig2.png)
 
 ### Ensemble model
 
@@ -99,11 +99,7 @@ We tested whether combining AlphaMissense, CADD, and PolyPhen in a logistic regr
 | AlphaMissense alone | 0.955 | 0.992 |
 | Ensemble (AM + CADD + PolyPhen) | 0.942 | 0.989 |
 
-The ensemble is worse. Feature weights after scaling: AlphaMissense +2.110, CADD +0.008, PolyPhen -0.050. The model learns to ignore CADD and discount PolyPhen. AlphaMissense already captures what they offer. Adding them introduces noise.
-
-![Ensemble vs AlphaMissense](archive/superseded-2026-10/figures/ensemble_vs_am.png)
-
-![Feature weights](archive/superseded-2026-10/figures/ensemble_weights.png)
+The ensemble is worse. Feature weights after scaling: AlphaMissense +2.110, CADD +0.008, PolyPhen -0.050. The model learns to ignore CADD and discount PolyPhen. AlphaMissense already captures what they offer. Adding them introduces noise. *(Pre-deduplication exploratory plots are retained in `archive/superseded-2026-10/figures/` for traceability only.)*
 
 ### Unclassified variants
 
@@ -131,7 +127,7 @@ We cross-referenced all 7 against ClinVar. Every one of them is unresolved.
 
 5 are classified as uncertain significance. 2 have conflicting classifications, meaning different labs have actively disagreed. AlphaMissense calls all 7 likely pathogenic.
 
-Leu986Pro and Arg1097Cys carry conflicting ClinVar classifications. Arg1097Cys was last evaluated in ClinVar in [NOT IN REPO].
+Leu986Pro and Arg1097Cys carry conflicting ClinVar classifications.
 
 **Retracted selection (AUDIT_RECORD.md:84-85).** These 7 variants were selected because they carry a 1000 Genomes Phase 3 allele-frequency entry (`AF_TGP`) in the VCF, not a gnomAD frequency. All seven are singletons or doubletons in 2,504 individuals. The selection has no basis in the data as originally described and is retained here for traceability only. They are not presented as candidates for follow-up.
 
@@ -183,7 +179,7 @@ Two are classified as varying clinical consequence: Ser1455Ter and Gln1476Ter. B
 
 **Purpose.** Test whether rule-based ACMG/AMP reasoning fails on different variants than AlphaMissense — that is, whether the two methods have complementary error profiles on the same benchmark.
 
-**Method.** Five criteria (PM1, PM2, PP3, BP4, BS3) applied by claude-sonnet-4-6 at temperature 0. PP3 at ClinGen-calibrated strength (supporting, or moderate when computational evidence is strong and concordant) per Pejaver et al. 2022. Evidence restricted to each variant's own data (AlphaMissense score, CADD, PolyPhen, SIFT, allele frequency). Design committed in d4d1f10 before results were run. PP3 calibration finding: LP classification was unreachable under strict 5-criterion combining; adopting the Pejaver 2022 calibrated PP3 strength made LP reachable (`docs/STATUS.md`) [NOT IN REPO: no results/ file supports the PP3 calibration finding].
+**Method.** Five criteria (PM1, PM2, PP3, BP4, BS3) applied by claude-sonnet-4-6 at temperature 0. PP3 at ClinGen-calibrated strength (supporting, or moderate when computational evidence is strong and concordant) per Pejaver et al. 2022. Evidence restricted to each variant's own data (AlphaMissense score, CADD, PolyPhen, SIFT, allele frequency). Design committed in d4d1f10 before results were run.
 
 **Results on 259 deduplicated variants** (`archive/side-analyses/results/acmg_llm/experiment_summary_dedup.json`):
 
